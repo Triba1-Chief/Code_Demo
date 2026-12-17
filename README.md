@@ -1,23 +1,26 @@
-# Programming exercises
+# Python programming exercises
 
-Start with [Queens on a chessboard](queens/). It is a short Python exercise about reasoning from coordinates. The project here is runnable in isolation. Its original assignment or mentorship context is unconfirmed.
+Four small exercises in board logic, text processing and binary data. These come from a mix of coursework, mentoring and practice. Individual authorship and reuse permissions vary. The example runners use only the Python standard library.
 
-## Other exercises
+## Try an exercise
 
-- [Minesweeper](Minesweepers_basic.py) is an archived exercise. Avoid calling play or generate_helper_board with positive mine counts. It initializes all cells to the mine sentinel, so the position search cannot find a free cell.
-- [COMP 251](https://github.com/Triba1-Chief/Assignments/tree/main/COMP-251/Assignment-2/src) contains the same scheduling and ball search source after whitespace normalization. Use that copy for course context.
+Run these commands from the repository root with Python 3.10 or newer.
 
-## Archive guide
+| Exercise | Command | What to look for |
+| --- | --- | --- |
+| [Mystery Word](mystery_word/) | `python -m mystery_word` | The letters left after crossing out programming languages spell PYTHON. |
+| [Queens](queens/) | `python queens/queens.py` | Five boards illustrate row, column and diagonal attacks. |
+| [Minesweeper](minesweeper/) | `python -m minesweeper` | Reveal safe squares or flag suspected mines on an 8 × 8 board. |
+| [Binary matrix comparison](qr_matrix/) | `python -m qr_matrix` | Load a small binary pattern and count its pixels. |
 
-The ZIPs preserve earlier versions. For organized university work, see [Assignments](https://github.com/Triba1-Chief/Assignments).
+Run `python -m unittest` to check all 2,016 pairs of queen positions, mine counts and clues, word-search boundaries, the example puzzle and matrix tolerance.
 
-| Archive | What to expect |
-| --- | --- |
-| Chess_game.zip | Original two-queen exercise extracted above |
-| Mystery_word.zip | Search a letter list in two directions and read unused letters. The example word list is data despite its .py suffix. Embedded examples need review. |
-| QRCode_builder.zip | Text and matrix helpers. Mixed package and local imports require the original Python directory layout. |
-| Gus the Caterpillar.zip | COMP 250 linked-structure exercise. The Caterpillar source differs from the curated course version. |
-| NecroNav.zip | Historical navigation exercise. Check the course framework requirements before trying to run. |
-| Software design diagrams_1.zip | Three PDF diagrams. Preserve alongside editable design files until equivalence is verified. |
+## Where the coursework lives
 
-These materials mix coursework, mentoring and practice. Do not assume shared or course-provided material carries permission for redistribution.
+- [COMP 251 scheduling and complete search](https://github.com/Triba1-Chief/Assignments/tree/main/COMP-251/Assignment-2/src)
+- [COMP 303 Random Motion Game and tests](https://github.com/Triba1-Chief/Assignments/tree/main/COMP-303/Assignment-2)
+- [COMP 303 CSV processing](https://github.com/Triba1-Chief/Assignments/tree/main/COMP-303/Assignment-3)
+
+The linked course folders contain the corresponding Java source and tests. [Original Python archives](archive/) retain versions that differ from the examples above. The chess exercise is available directly in the queens folder. Earlier versions of the other files remain in [the pre-cleanup snapshot](https://github.com/Triba1-Chief/Code_Demo/tree/fc359061a09f184c5a83851d92bcdfc737086fb9).
+
+The remaining Caterpillar, NecroNav, Random Motion documentation and software design files are historical materials. They may require course infrastructure. Check course and collaborator permissions before redistributing them.
